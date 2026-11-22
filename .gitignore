@@ -7,7 +7,6 @@
 !/.tarignore
 !/.gitignore_global
 !/.bash_profile
-!/.mdkirrc
 
 !/*.md
 !/LICENSE
