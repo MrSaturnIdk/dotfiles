@@ -8,9 +8,6 @@ alias rmswp='find . -type f -name ".*.sw?" -delete'
 alias lspkg="printf '%s\n' \"\${PATH//:/$'\n'}\" | xargs ls -A --color=auto"
 alias browse='lynx -accept_all_cookies'
 alias pager='vim -u /dev/null -'
-findref() {
-	lynx -accept_all_cookies "https://cppreference.com/index.php?search=${1}"
-}
 
 # Mass wall of exports and stuff
 case ":${PATH}:" in
